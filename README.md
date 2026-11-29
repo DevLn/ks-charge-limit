@@ -75,7 +75,7 @@ The plugin uses the first of these files that exists:
 | `battery/store_mode` | 0 | 1 | |
 | `/proc/mtk_battery_cmd/current_cmd` | `0 0` | `0 1` | MediaTek K101 (MT6580), Android 8.1 |
 
-Relative paths are under `/sys/class/power_supply/`. The plugin only checks that a file exists and writes to it, never reads it: on the K101 a read of `current_cmd` stops charging. The Fire and Lenovo rows are tested with the plugin. The K101 switch is confirmed by hand on the device, not yet with the plugin. The others come from common charge limiter apps. Without any of them the plugin page reports that the device has no known charging switch.
+Relative paths are under `/sys/class/power_supply/`. The plugin only checks that a file exists and writes to it, never reads it: on the K101 a read of `current_cmd` stops charging. The Fire, Lenovo and K101 rows are tested with the plugin. The others come from common charge limiter apps. Without any of them the plugin page reports that the device has no known charging switch.
 
 ### Your own switch
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 (unreleased)
+
+
+### Features
+
+* custom charging switch: `switchPath`, `chargeValue` and `stopValue` settings, and a `charging_switch` sensor showing the switch in use
+* MediaTek K101 switch (`/proc/mtk_battery_cmd/current_cmd`), tested on the device
+* release the switch when the plugin stops (needs Kiosk Satellite 2026.11.16+)
+
 ## [0.1.1](https://github.com/syphernl/ks-charge-limit/compare/0.1.0...0.1.1) (2026-10-30)
 
 
