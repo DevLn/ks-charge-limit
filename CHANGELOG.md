@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.1.0](https://github.com/DevLn/ks-charge-limit/compare/0.1.1...0.1.0) (2026-11-29)
+
+
+### Features
+
+* custom charging switch, MediaTek K101 switch, release on stop ([3daed43](https://github.com/DevLn/ks-charge-limit/commit/3daed434c86f480837df48b1506134a5d7934a4e))
+* icon, a battery with the limit line ([7f97fe9](https://github.com/DevLn/ks-charge-limit/commit/7f97fe9a0e35287d4c305ccd5109be0a86bff90f))
+* keep the battery between two levels through the kernel charging switch ([6d13099](https://github.com/DevLn/ks-charge-limit/commit/6d1309972ce046db133b34dd6d56bea0eab9f7a3))
+
+
+### Bug Fixes
+
+* findings from the code review of 0.1.0 ([21c7596](https://github.com/DevLn/ks-charge-limit/commit/21c75961d07f5a3751c151bd610017ce06ec483d))
+
+
+### Miscellaneous Chores
+
+* stay on 0.x until the plugin has run on all tablets ([0eed011](https://github.com/DevLn/ks-charge-limit/commit/0eed011c8bec2d5d4b78bb2657ca6eb4554e9875))
+
 ## [0.1.1](https://github.com/syphernl/ks-charge-limit/compare/0.1.0...0.1.1) (2026-10-30)
 
 
